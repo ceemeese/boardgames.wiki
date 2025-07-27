@@ -1,5 +1,3 @@
-# Introducción técnica
-
 Esta API de gestión de juegos de mesa está construida con una arquitectura desacoplada (frontend y backend separados) y se ejecuta mediante contenedores Docker.
 
 La guía técnica completa — incluyendo pasos de instalación, configuración de entorno, ejecución con Docker, pruebas y monitorización — se encuentra detallada en el [README del repositorio](https://github.com/ceemeese/boardgames#readme).
