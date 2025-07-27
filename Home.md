@@ -1,5 +1,3 @@
-# Boardgames API
-
 Bienvenido/a a la documentación de la API **Boardgames**, un sistema para la gestión de colecciones y partidas de juegos de mesa.
 
 Esta API REST permite realizar operaciones como:
