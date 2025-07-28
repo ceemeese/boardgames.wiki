@@ -1,4 +1,4 @@
-<html><head></head><body><h1>API Users - Documentación</h1>
+<html><head></head><body>
 <h2>Descripción General</h2>
 <p>La entidad <strong>Users</strong> gestiona la información de los usuarios del sistema. Proporciona operaciones CRUD completas con validación de datos y verificación de unicidad para campos críticos como email y alias.</p>
 <h2>Estructura de Datos</h2>
@@ -248,6 +248,24 @@ password | String | Contraseña del usuario
 <li><strong>500</strong>: Errores internos del servidor</li>
 <li>Logs de errores para debugging (visible en <code>postUser</code>)</li>
 </ul>
+
+
+<h3>Relaciones de Base de Datos</h3>
+
+#### Tabla Principal: `users`
+- `id`: Clave primaria
+- `name`: Nombre del usuario
+- `surname`: Apellido del usuario
+- `email`: Correo (único)
+- `alias`: Apodo (único)
+- `password`: Contraseña usuario
+`
+
+#### Tabla de Relación: `gamesUsers`
+- Relaciona partidas con usuarios participantes
+- `gameId`: FK hacia `games.id`
+- `userId`: FK hacia `users.id`
+
 <h2>Consideraciones de Seguridad</h2>
 <h3>⚠️ Aspectos de Seguridad a Mejorar</h3>
 <ul>
